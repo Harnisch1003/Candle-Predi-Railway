@@ -1,0 +1,1 @@
+worker: python multi_crypto_telegram_predictor.py
